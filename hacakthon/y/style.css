@@ -1,0 +1,531 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar img{
+    padding-left: 20px;
+    padding-top: 10px;
+    width: 120px;
+    height: 80px;
+}
+
+
+
+.navbar{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+ul{
+    font-family:"Newsreader", serif;
+    font-size: large;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 0px;
+    padding: -4px 20px;
+    gap: 0px;
+    padding-top: -10px;
+    margin-top: -35px;
+    margin-bottom: 10px;
+    position: absolute;
+    top: 10%;
+    left: 4%;
+    
+}
+
+ul li{
+    margin: 0px 15px; 
+    padding-left: 100px;
+    color: cornflowerblue;
+}
+
+ul li:hover{
+    color: plum;
+}
+
+ul li a{
+    color: cornflowerblue;
+    cursor: pointer;
+}
+
+ul li a:hover{
+    color: plum;
+}
+
+.navbar i{
+    position: absolute;
+    top:5%;
+    left: 93%;
+    font-size: x-large;
+    color: cornflowerblue;
+}
+
+.navbar i:hover{
+    color: plum;
+}
+
+/* hero section */
+
+.hero{
+    background-image: url(images/bannerr-jpg.jpg);
+    margin-top: 0px;
+    padding-left:1513px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   width: 10px;
+   height: 650px;
+    
+}
+
+/* Categories */
+
+.men img{
+    width: 350px;
+    height: 350px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.men h2{
+    font-family: sans-serif;
+    font-size: xx-large;
+    padding-left: 77px;
+}
+
+.women img{
+    position: absolute;
+    top: 114%;
+    left: 33%;
+    width: 350px;
+    height: 350px;
+    padding-left: 40px ;
+}
+
+.women h2{
+    font-family: sans-serif;
+    font-size: xx-large;
+    position: absolute;
+    top: 162%;
+    left: 38%;
+}
+
+.kids img{
+    width: 350px;
+    height: 350px;
+    position: absolute;
+    top: 114%;
+    left: 67%;
+    padding-left: 40px ;
+}
+
+.kids h2{
+    font-family: sans-serif;
+    font-size: xx-large;
+    position: absolute;
+    top: 162%;
+    left: 74%;
+}
+
+/* Trending */
+
+.men1 img{
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.men1 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+.women1 img{
+    position: absolute;
+    top: 218%;
+    left: 24%;
+    width: 250px;
+    height: 250px;
+    padding-left: 40px ;
+}
+
+.women1 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    position: absolute;
+    top: 253%;
+    left: 29%;
+}
+
+.kids1 img{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    top: 218%;
+    left: 50%;
+    padding-left: 40px ;
+}
+
+.kids1 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    position: absolute;
+    top: 253%;
+    left: 55%;
+}
+
+.uni1 img{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    top: 218%;
+    left: 75%;
+    padding-left: 40px ;
+}
+
+.uni1 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    position: absolute;
+    top: 253%;
+    left: 83%;
+}
+
+.trend{
+    font-family: sans-serif, cursive;
+    font-size: xxx-large;
+    font-weight: lighter;
+    margin-top: 170px;
+    padding-left: 50px;
+     color: rgb(12, 6, 91);
+}
+
+/* hero section1 */
+
+.hero1 img{
+    margin-top: 140px;
+    padding-left:13px;
+    width: 1510px;
+    height: 480px;
+    
+}
+
+.hero-content1 h2{
+    position: absolute;
+    top: 283%;
+    left: 34%;
+    margin-left: -30px ;
+    font-size: xxx-large;
+    font-family: "MedievalSharp",sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.hero-content1 p{
+    position: absolute;
+    top: 300%;
+    left: 25%;
+    margin-left: -30px ;
+    font-size: xx-large;
+    font-family: "MedievalSharp",serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* YML*/
+
+.men2 img{
+    width: 250px;
+    height: 250px;
+    padding-left: 20px ;
+    margin-top: 90px;
+}
+
+.men2 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    padding-left: 65px;
+}
+
+.women2 img{
+    position: absolute;
+    top: 393%;
+    left: 24%;
+    width: 250px;
+    height: 250px;
+    padding-left: 40px ;
+}
+
+.women2 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    position: absolute;
+    top: 428%;
+    left: 30%;
+}
+
+.kids2 img{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    top: 393%;
+    left: 50%;
+    padding-left: 40px ;
+}
+
+.kids2 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    position: absolute;
+    top: 428%;
+    left: 55%;
+}
+
+.uni2 img{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    top: 393%;
+    left: 75%;
+    padding-left: 40px ;
+}
+
+.uni2 h2{
+    font-family: sans-serif;
+    font-size: x-large;
+    position: absolute;
+    top: 428%;
+    left: 82%;
+}
+
+.yml{
+    font-family: sans-serif, cursive;
+    font-size: xxx-large;
+    font-weight: lighter;
+    margin-top: 170px;
+    padding-left: 50px;
+    color: rgb(12, 6, 91);
+}
+
+/* cards */
+
+.main{
+    display: inline-block;
+}
+.cards{
+    width: 19%;
+    margin: 100px;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px gray;
+    background-color: white
+}
+
+
+
+.image img{
+   width: 100%;
+   border-top-left-radius: 8px;
+   border-top-right-radius: 8px;
+
+}
+
+.btn button{
+    margin: 8px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 1px black;
+    padding: 10px;
+    border-radius: 15px;
+    color: purple;
+    background-color: plum;
+    
+}
+
+.btn1 button{
+    margin: 8px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 1px black;
+    padding: 10px;
+    border-radius: 15px;
+    color: purple;
+    background-color: plum;
+    
+}
+
+.btn2 button{
+    margin: 8px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 1px black;
+    padding: 10px;
+    border-radius: 15px;
+    color: purple;
+    background-color: plum;
+    
+}
+
+.btn a{
+    color: purple;
+}
+
+.btn1 a{
+    color: purple;
+}
+
+.btn2 a{
+    color: purple;
+}
+
+.title{
+    padding: 2px;
+    padding-left: 9px;
+}
+
+.description{
+
+    padding: 7px;
+    padding-left: 9px;
+    padding-bottom: 60px ;
+    text-align: left;
+}
+
+
+.latest{
+    font-family: sans-serif, cursive;
+    font-size: xxx-large;
+    font-weight: lighter;
+    margin-top: 170px;
+    padding-left: 50px;
+    color: rgb(12, 6, 91);
+}
+
+/* icon */
+
+.iconbar i{
+    font-size: 100px;
+    color: rgb(38, 3, 62);
+}
+
+.icon-t i{
+    position: absolute;
+    top: 575%;
+    left: 10%;
+}
+
+.iconbar .ffd{
+    font-family: sans-serif;
+    font-size: larger;
+    position: absolute;
+    top: 590%;
+    left: 9%;
+}
+
+
+.iconbar .ffd1{
+    font-family: sans-serif;
+    font-size: medium;
+    position: absolute;
+    top: 594%;
+    left: 9%;
+}
+
+.icon-p i{
+    position: absolute;
+    top: 574%;
+    left: 33%;
+}
+
+
+.iconbar .sp{
+    font-family: sans-serif;
+    font-size: larger;
+    position: absolute;
+    top: 590%;
+    left: 32%;
+}
+
+
+.iconbar .sp1{
+    font-family: sans-serif;
+    font-size: medium;
+    position: absolute;
+    top: 594%;
+    left: 31%;
+}
+
+
+.icon-m i{
+    position: absolute;
+    top: 574%;
+    left: 55%;
+}
+
+
+.iconbar .mbg{
+    font-family: sans-serif;
+    font-size: larger;
+    position: absolute;
+    top: 590%;
+    left: 52%;
+}
+
+
+.iconbar .mbg1{
+    font-family: sans-serif;
+    font-size: medium;
+    position: absolute;
+    top: 594%;
+    left: 53%;
+}
+
+.icon-s i{
+    position: absolute;
+    top: 574%;
+    left: 75%;
+}
+
+.iconbar .os{
+    font-family: sans-serif;
+    font-size: larger;
+    position: absolute;
+    top: 590%;
+    left: 74%;
+}
+
+
+.iconbar .os1{
+    font-family: sans-serif;
+    font-size: medium;
+    position: absolute;
+    top: 594%;
+    left: 73%;
+}
+
+
+.footer{
+    margin-top: 360px;
+    background-color: cornflowerblue;
+    font-style: 'poppins'sans-serif ;
+    color: black;
+    text-align: center;
+    padding: 8px;
+}
+
+
+
+
+
+
+
+
+
